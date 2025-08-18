@@ -1,51 +1,136 @@
-# 🛍 Next Shopify Storefront
+# 🛍 Next.js Shopify Storefront Template
 
-A **[Shopping Cart](https://github.com/Maxvien/next-shopify-storefront)** built with
-[ESMate](https://github.com/VienDinhCom/esmate), [TypeScript](https://www.typescriptlang.org),
-[Tailwind CSS](https://tailwindcss.com), [Headless UI](https://headlessui.com), [Next.js](https://nextjs.org),
-[React.js](https://react.dev), [Shopify Hydrogen React](https://shopify.dev/docs/api/hydrogen-react), and
-[Shopify Storefront GraphQL API](https://shopify.dev/docs/api/storefront).
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/hashd2035/next-shopify-storefront)
 
-![Next Shopify Storefront - GitHub Repo Stars](https://img.shields.io/github/stars/maxvien/next-shopify-storefront?label=Stars)
-![Next Shopify Storefront - GitHub forks](https://img.shields.io/github/forks/maxvien/next-shopify-storefront?label=Forks)
-![Next Shopify Storefront - Started Years](https://img.shields.io/badge/Since-2019-blue?style=flat)
+A **production-ready e-commerce foundation** for agencies building Shopify storefronts. Built with [Next.js 15](https://nextjs.org), [TypeScript](https://www.typescriptlang.org), [Tailwind CSS 4](https://tailwindcss.com), [Headless UI](https://headlessui.com), [Shopify Hydrogen React](https://shopify.dev/docs/api/hydrogen-react), and [Shopify Storefront GraphQL API](https://shopify.dev/docs/api/storefront).
 
-## Experience
+![Next.js](https://img.shields.io/badge/Next.js-15.3.3-black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.8.3-blue)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.1.8-06B6D4)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-When I started this project, I had no idea how complex building a storefront could be. But step by step, I figured it
-out.
+## 🚀 Features
 
-I designed and built everything from scratch—structuring data, styling components, making sure everything loads fast. I
-used [GraphQL Zeus](https://github.com/graphql-editor/graphql-zeus) to talk to
-[Shopify’s GraphQL API](https://shopify.dev/docs/api/storefront),
-[Shopify Hydrogen](https://shopify.dev/docs/custom-storefronts/hydrogen-react) to power the storefront, and
-[Next.js](https://nextjs.org) for performance.
+### **Core E-commerce Functionality**
+- ✅ **Product Catalog** - Responsive grid with pagination  
+- ✅ **Product Detail Pages** - Variant selection, image display
+- ✅ **Shopping Cart** - Add/remove items, quantity management
+- ✅ **Checkout Integration** - Seamless Shopify checkout redirect
+- ✅ **SEO Optimized** - Dynamic meta tags, structured data
+- ✅ **Performance Optimized** - Static generation, image optimization
 
-[Tailwind CSS](https://tailwindcss.com/) and [Headless UI](https://headlessui.com/) made styling smooth.
-[TypeScript](https://www.typescriptlang.org/) kept everything safe and predictable.
-[React Use](https://github.com/streamich/react-use) Hooks sped up development. I even built
-[Shopify Utilities](https://www.npmjs.com/package/@maxvien/shopify) to make selecting product variants easier.
+### **Agency-Ready Features**
+- 🎨 **Easy Customization** - Documented customization points with code examples
+- 📱 **Mobile-First Design** - Responsive, accessible, professional UI
+- 🔧 **TypeScript** - Full type safety with GraphQL code generation
+- ⚡ **Modern Stack** - Next.js 15, React 18, Tailwind CSS 4
+- 📊 **Analytics Ready** - Google Analytics, Facebook Pixel integration
+- 🚀 **Deploy Anywhere** - Vercel, Netlify, custom servers
 
-Then came [SEO](https://www.npmjs.com/package/next-seo), best practices, and refining the user experience.
-[Swiper](https://swiperjs.com/) made touch interactions feel natural. [ESMate](https://github.com/VienDinhCom/esmate),
-[ESlint](https://eslint.org/) and [Prettier](https://prettier.io/) kept the code clean.
+### **Developer Experience**
+- 🛠️ **ESMate Build System** - Streamlined development workflow
+- 🎯 **Code Quality** - ESLint, Prettier, TypeScript validation
+- 📝 **Comprehensive Documentation** - Agency workflow guides included
+- 🔄 **CI/CD Ready** - GitHub Actions for automated deployment
 
-It was a process of learning, breaking things, fixing them, and refining. And in the end, it wasn’t just about building
-a store—it was about building something that works beautifully.
+## 📖 Documentation
 
-If you like this project, hit the **STAR** button to bookmark it ⭐️
+**For Agencies:**
+- [`docs/architecture.md`](./docs/architecture.md) - Technical overview and customization guide
+- [`docs/client-discovery-questionnaire.md`](./docs/client-discovery-questionnaire.md) - 50+ questions for client projects
+- [`docs/customization-playbook.md`](./docs/customization-playbook.md) - Step-by-step customization with code examples
+- [`docs/client-onboarding-checklist.md`](./docs/client-onboarding-checklist.md) - Project execution workflow
+- [`docs/technical-handoff-guide.md`](./docs/technical-handoff-guide.md) - Client handoff and training
+- [`DEPLOYMENT.md`](./DEPLOYMENT.md) - Deployment and hosting guide
 
-## Demonstration
+**Quick Start:**
+- 📋 Use [`client-discovery-questionnaire.md`](./docs/client-discovery-questionnaire.md) during sales calls
+- 🚀 Follow [`client-onboarding-checklist.md`](./docs/client-onboarding-checklist.md) for project execution  
+- 🎨 Reference [`customization-playbook.md`](./docs/customization-playbook.md) for implementation
+- 📖 Use [`how-to-use-documentation.md`](./docs/how-to-use-documentation.md) for workflow orchestration
 
-You can visit here to see the demo: https://next-shopify-storefront.vercel.app/
+If you find this project useful, please **⭐ star** it to show your support!
 
-## Installation
+## 🎯 Quick Start
 
-Clone the source code into your computer.
-
+### 1. Use This Template
 ```bash
-git clone https://github.com/VienDinhCom/next-shopify-storefront.git
+# Use GitHub template feature or clone
+git clone https://github.com/hashd2035/next-shopify-storefront.git
+cd next-shopify-storefront
 ```
+
+### 2. Install Dependencies
+```bash
+npm install
+```
+
+### 3. Environment Setup
+```bash
+# Copy environment variables
+cp .env.example .env
+
+# Edit .env with your Shopify credentials
+NEXT_PUBLIC_SHOPIFY_STORE_DOMAIN=your-store.myshopify.com
+NEXT_PUBLIC_SHOPIFY_STOREFRONT_API_TOKEN=your-storefront-token
+NEXT_PUBLIC_SHOPIFY_STOREFRONT_API_VERSION=2025-04
+```
+
+### 4. Generate GraphQL Types & Start Development
+```bash
+npm run codegen
+npm run dev
+```
+
+Visit `http://localhost:3000` to see your storefront!
+
+## 🚀 Deploy to Vercel
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/hashd2035/next-shopify-storefront)
+
+**Or manual deployment:**
+1. Push your repository to GitHub
+2. Connect to [Vercel](https://vercel.com)
+3. Add environment variables in Vercel dashboard
+4. Deploy automatically
+
+See [`DEPLOYMENT.md`](./DEPLOYMENT.md) for detailed deployment instructions.
+
+## 🎨 Customization
+
+### Quick 30-Minute Customization
+```css
+/* Update brand colors in src/assets/style.css */
+@theme {
+  --color-primary-500: #your-brand-color;
+  --color-primary-600: #darker-brand-color;
+}
+```
+
+```tsx
+// Update hero content in src/sections/hero-section.tsx
+// Replace the existing h1 and p tags with:
+<>
+  <h1>Your Client's Store Name</h1>
+  <p>Custom tagline and messaging...</p>
+</>
+```
+
+See [`docs/customization-playbook.md`](./docs/customization-playbook.md) for complete customization guide.
+
+## 💼 For Agencies
+
+This template includes comprehensive agency documentation:
+
+- **Client Discovery** - 50+ questions for accurate project scoping
+- **Project Management** - Step-by-step checklists and workflows  
+- **Code Examples** - Copy-paste customization patterns
+- **Handoff Guides** - Client training and technical transfer
+- **Pricing Guidelines** - Based on customization complexity
+
+Perfect for agencies delivering Shopify storefronts efficiently and professionally.
+
+## 📋 Template Setup
 
 **This project was developed with Node 22 and NPM 10.**<br>
 
